@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1920&auto=format&fit=crop">
+<link rel="preload" as="image" href="photos/hall5.jpg">
 <style>
 :root{
   --bg:#0a0a10; --bg2:#101018; --panel:#14141f; --line:rgba(212,175,55,.18);
@@ -60,7 +60,7 @@ nav.scrolled{background:rgba(10,10,16,.82);backdrop-filter:blur(14px);-webkit-ba
 
 /* ---------- hero ---------- */
 #hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-.hero-bg{position:absolute;inset:-8%;background:url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1920&auto=format&fit=crop') center/cover;animation:kenburns 22s ease-in-out infinite alternate;will-change:transform}
+.hero-bg{position:absolute;inset:-8%;background:url('photos/hall5.jpg') center/cover;animation:kenburns 22s ease-in-out infinite alternate;will-change:transform}
 @keyframes kenburns{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2%)}}
 .hero-overlay{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(10,10,16,.35) 0%,rgba(10,10,16,.82) 75%),linear-gradient(to bottom,rgba(10,10,16,.55),rgba(10,10,16,.25) 40%,var(--bg) 98%)}
 #particles{position:absolute;inset:0;pointer-events:none}
@@ -286,12 +286,12 @@ footer .copy{margin-top:34px;padding-top:22px;border-top:1px solid rgba(212,175,
       <div class="sec-line"></div>
     </div>
     <div class="gal-grid">
-      <div class="gal-item tall rv"><img loading="lazy" src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=900&auto=format&fit=crop" alt="أجواء القاعة"><div class="cap">أجواء الفرح</div></div>
-      <div class="gal-item rv"><img loading="lazy" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=900&auto=format&fit=crop" alt="تجهيز الترابيزات"><div class="cap">تجهيز الضيافة</div></div>
-      <div class="gal-item rv"><img loading="lazy" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=900&auto=format&fit=crop" alt="تزيين الممر"><div class="cap">تفاصيل التزيين</div></div>
-      <div class="gal-item rv"><img loading="lazy" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=900&auto=format&fit=crop" alt="لحظات الفرح"><div class="cap">لحظات لا تُنسى</div></div>
-      <div class="gal-item tall rv"><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=900&auto=format&fit=crop" alt="زفة العرسان"><div class="cap">زفة ملكية</div></div>
-      <div class="gal-item rv"><img loading="lazy" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=900&auto=format&fit=crop" alt="سهرة العشاء"><div class="cap">سهرات العشاء</div></div>
+      <div class="gal-item tall rv"><img loading="lazy" src="photos/hall1.jpg" alt="كوشة الفرح"><div class="cap">كوشة الفرح</div></div>
+      <div class="gal-item rv"><img loading="lazy" src="photos/hall4.jpg" alt="القاعة من الداخل"><div class="cap">القاعة من الداخل</div></div>
+      <div class="gal-item rv"><img loading="lazy" src="photos/hall2.jpg" alt="تجهيز الكوشة"><div class="cap">تجهيزات الكوشة</div></div>
+      <div class="gal-item rv"><img loading="lazy" src="photos/hall6.jpg" alt="تنظيم الترابيزات"><div class="cap">تنظيم الضيافة</div></div>
+      <div class="gal-item tall rv"><img loading="lazy" src="photos/hall7.jpg" alt="دانس فلور وإضاءة"><div class="cap">دانس فلور وإضاءة</div></div>
+      <div class="gal-item rv"><img loading="lazy" src="photos/hall3.jpg" alt="تفاصيل التزيين"><div class="cap">تفاصيل التزيين</div></div>
     </div>
   </div>
 </section>
@@ -515,14 +515,14 @@ sizeCanvas(); addEventListener('resize', sizeCanvas);
 const lb = document.getElementById('lightbox'), lbImg = lb.querySelector('img');
 document.querySelectorAll('.gal-item img').forEach(img => {
   img.parentElement.addEventListener('click', () => {
-    lbImg.src = img.src.replace('w=900', 'w=1600'); lb.classList.add('open');
+    lbImg.src = img.src; lb.classList.add('open');
   });
 });
 lb.addEventListener('click', () => lb.classList.remove('open'));
 
 /* image fallback */
 document.querySelectorAll('.gal-item img').forEach((img, i) => {
-  img.onerror = () => { img.onerror = null; img.src = 'https://picsum.photos/seed/royal' + i + '/900/900'; };
+  img.onerror = () => { img.onerror = null; img.src = 'photos/hall5.jpg'; };
 });
 
 /* whatsapp CTAs */
